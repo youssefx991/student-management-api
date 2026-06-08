@@ -1,0 +1,39 @@
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+Generated\ Files/
+
+## Rider / VS Code
+.idea/
+.vscode/
+*.csproj.user
+
+## OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Testing & Coverage
+TestResults/
+*.clog
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Database files
+*.mdf
+*.ldf
+*.ndf
